@@ -1,0 +1,14 @@
+{
+  "data": {"url": "delta_e_deuteranopia.csv"},
+  "mark": "line",
+  "encoding": {
+    "x": {"field": "Position", "type": "quantitative"},
+    "y": {"field": "Delta_E_Deut", "type": "quantitative"},
+    "color": {"field": "Colormap", "type": "nominal"}
+  },
+  "layer": [
+    {"mark": "line"},
+    {"mark": {"type":"rule", "color":"red"}, "encoding":{"y":{"value":100}}}
+  ],
+  "title": "Delta E (Deuteranopia) Viridis, Rainbow, Custom"
+}

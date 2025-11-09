@@ -1,0 +1,10 @@
+{
+  "data": {"url": "delta_l_comparison.csv"},
+  "mark": "line",
+  "encoding": {
+    "x": {"field": "Position", "type": "quantitative"},
+    "y": {"field": "Delta_L", "type": "quantitative"},
+    "color": {"field": "Colormap", "type": "nominal"}
+  },
+  "title": "Delta L for Viridis, Rainbow, Custom"
+}
